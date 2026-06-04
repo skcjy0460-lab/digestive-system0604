@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "공격인자억제제": {
+      "subcategories": {
+        "PPI": ["Esomeprazole (에소메졸, 넥시움)", "Omeprazole (로섹)", "Lansoprazole (란스톤)", "Pantoprazole (판토록)", "Rabeprazole (파리에트)", "Dexlansoprazole (덱실란트)", "Ilaprazole (놀텍)"],
+        "H2RA": ["Famotidine (가스터)", "Nizatidine (액시드)", "Cimetidine (타가메트)", "Lafutidine (스토가)", "Roxatidine (로니트)"],
+        "P-CAB": ["Tegoprazan (케이캡)", "Fexuprazan (펙수클루)", "Vonoprazan (보노사브)"]
+      },
+      "rule": "공격인자억제제 그룹 내에서는 원칙적으로 1종만 급여 인정. (PPI+H2RA 취침전 병용은 야간 산 과다분비 확인 시 예외 인정)"
+    },
+    "방어인자증강제": {
+      "items": ["Rebamipide (무코스타)", "Teprenone (셀벡스)", "Ecabet Sodium (에카베트)", "Polaprezinc (폴라프레징크)", "Sucralfate (아루사루민)", "Misoprostol (싸이토텍)", "DA-9601 (스티렌)", "Artemisia herb extract (애엽추출물)"],
+      "rule": "방어인자증강제 그룹 내에서는 1종만 급여 인정."
+    },
+    "증상개선제": {
+      "items": ["Itopride (가나톤)", "Mosapride (가스모틴)", "Domperidone (모티리움)", "Levosulpiride (레보프라이드)", "Metoclopramide (맥페란)", "Trimebutine (폴리부틴)"],
+      "rule": "증상개선제 그룹 내에서는 1종만 급여 인정."
+    },
+    "제산제": {
+      "items": ["Aluminum Hydroxide/Magnesium Hydroxide (알마겔, 겔포스)", "Sodium Bicarbonate", "Calcium Carbonate", "Hydrotalcite"],
+      "rule": "타 계열 약제와 병용 시 별도로 추가 인정 가능."
+    }
+  },
+  "combination_rules": [
+    {
+      "combination": ["PPI", "H2RA"],
+      "status": "주의/예외",
+      "description": "일반적으로 1종만 인정되나, 야간 산 과다분비 증상 완화를 위해 PPI(주간) + H2RA(취침전) 병용 시 객관적 소견이 있다면 인정 가능."
+    },
+    {
+      "combination": ["PPI", "P-CAB"],
+      "status": "불가",
+      "description": "동일 기전의 강력한 위산분비 억제제로 병용 투여 근거 부족 및 삭감 대상."
+    },
+    {
+      "combination": ["P-CAB", "H2RA"],
+      "status": "불가",
+      "description": "병용 투여 인정되지 않음."
+    },
+    {
+      "combination": ["공격인자억제제", "방어인자증강제", "증상개선제", "제산제"],
+      "status": "가능",
+      "description": "각 계열별 1종씩 총 4종까지는 원칙적으로 병용 인정 가능."
+    }
+  ]
+}
